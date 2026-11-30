@@ -3,7 +3,7 @@
 **English | [简体中文](README.md)**
 
 Bare-metal port of [PCem](https://pcem-emulator.co.uk/) V17's x86 interpreter and PC device
-models to the Wildfire Challenger V1 board (STM32F429IGT6, Cortex-M4F, 180 MHz), simulating
+models to the 野火挑战者 V1 board (STM32F429IGT6, Cortex-M4F, 180 MHz), simulating
 **exactly one machine**: AMI 386DX + OPTi 495 SX / Intel i386DX/16 / CGA / 1 MB RAM /
 no FPU / no sound / no IDE disk.
 
