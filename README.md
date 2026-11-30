@@ -1,5 +1,7 @@
 # PCem-M4：从 PCem 移植到 STM32 的简易 PC 模拟器
 
+**简体中文 | [English](README.en.md)**
+
 在野火挑战者 V1 开发板（STM32F429IGT6，Cortex-M4F，180MHz）上，用**裸机**方式运行
 [PCem](https://pcem-emulator.co.uk/) V17 的 x86 解释器与 PC 设备模型，**只模拟一种机型**——
 AMI 386DX + OPTi 495 SX 主板 / Intel i386DX/16 / CGA / 1MB 内存 / 无 FPU / 无声音 / 无 IDE 硬盘。
@@ -7,7 +9,9 @@ AMI 386DX + OPTi 495 SX 主板 / Intel i386DX/16 / CGA / 1MB 内存 / 无 FPU / 
 **当前状态：BIOS 完整 POST、AMI SETUP 可交互；MS-DOS 6.22 从固化在 SPI Flash 的 1.44MB
 软盘镜像自动引导到 `A:\>`，复位即可运行，全程无需按键。**
 
-> 仓库：<https://gitcode.com/2401_87097737/A_simple_PC_simulator_ported_from_PCem_to_STM32>
+> 仓库：
+> <https://gitcode.com/2401_87097737/A_simple_PC_simulator_ported_from_PCem_to_STM32>
+> <https://github.com/heya1234/A_simple_PC_simulator_ported_from_PCem_to_STM32>
 
 ---
 
@@ -147,7 +151,7 @@ python -m pyocd reset -u <UID> -t stm32f429xi
 ```
 
 默认工具链路径 `G:\pj\.tools\arm-gnu-toolchain-...`，可用 `-GccHome` 覆盖；
-烧写默认探针 UID `5c4931d761597440`，可用 `-ProbeUid` 覆盖。
+烧写默认探针 UID 可用 `-ProbeUid` 覆盖。
 
 ### 3. 串口终端
 
@@ -224,4 +228,3 @@ CH340 串口（COM6）、W25Q128 SPI Flash、MS-DOS 6.22 软盘镜像。
 
 - PCem：<https://pcem-emulator.co.uk/>（GPL v2）
 - 目标机型配置：PCem `ami386dx`（AMI 386DX clone + OPTi 82C495 SX）
-- 同板参考项目：KolibriOS-M4（Cortex-M4 上的 KolibriOS 内核骨架移植）
