@@ -1,0 +1,10 @@
+build/
+*.o
+*.o.d
+*.elf
+*.hex
+*.bin
+*.map
+/src/emu/pcem_font_data.c
+/rom/*
+!/rom/README.md
