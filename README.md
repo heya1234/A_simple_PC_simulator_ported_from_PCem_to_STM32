@@ -215,7 +215,7 @@ pcem-m4/
 |---|---|
 | AI 模型 | **DeepSeek V4.1 Flash 1017**（`deepseek-flash`） |
 | AI 运行环境 | **DeepSeek Harness（DSH）** 智能体环境 |
-| 对话记录 | [`chat/session.v4.jsonl.zstd`](chat/session.v4.jsonl.zstd)（完整的开发过程会话，3336 行 JSONL，zstd 压缩；`zstd -d chat/session.v4.jsonl.zstd` 解压查看） |
+| 对话记录 | [`chat/session.v4.jsonl.zstd`](chat/session.v4.jsonl.zstd)（完整的开发过程会话，3336 行 JSONL，zstd 压缩；已脱敏 Windows 用户名与调试器 UID；`zstd -d chat/session.v4.jsonl.zstd` 解压查看） |
 
 实测工作链：arm-none-eabi-gcc 14.3、pyOCD 0.46 + fireDAP、STM32F429IGT6 挑战者 V1 核心板、
 CH340 串口（COM6）、W25Q128 SPI Flash、MS-DOS 6.22 软盘镜像。
