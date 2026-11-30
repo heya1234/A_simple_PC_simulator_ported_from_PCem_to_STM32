@@ -207,6 +207,19 @@ pcem-m4/
 - **CMOS 不持久**：SETUP 中修改的 CMOS 只存在 RAM，复位后恢复内嵌默认值。
 - **镜像更新**：固化后启动不等待上传；要换镜像需先清 SPI Flash 头部。
 
+## 开发环境与 AI
+
+本项目的设计、编码、烧写与全部实测调试由 AI 智能体在上述硬件上从零完成：
+
+| 项 | 说明 |
+|---|---|
+| AI 模型 | **DeepSeek V4.1 Flash 1017**（`deepseek-flash`） |
+| AI 运行环境 | **DeepSeek Harness（DSH）** 智能体环境 |
+| 对话记录 | [`chat/session.v4.jsonl.zstd`](chat/session.v4.jsonl.zstd)（完整的开发过程会话，3336 行 JSONL，zstd 压缩；`zstd -d chat/session.v4.jsonl.zstd` 解压查看） |
+
+实测工作链：arm-none-eabi-gcc 14.3、pyOCD 0.46 + fireDAP、STM32F429IGT6 挑战者 V1 核心板、
+CH340 串口（COM6）、W25Q128 SPI Flash、MS-DOS 6.22 软盘镜像。
+
 ## 参考
 
 - PCem：<https://pcem-emulator.co.uk/>（GPL v2）
